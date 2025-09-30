@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bono +100% - Baireslots</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: #000;
+    }
+    .hero img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .desktop { display: block; }
+    .mobile { display: none; }
+    @media (max-width: 768px) {
+      .desktop { display: none; }
+      .mobile { display: block; }
+    }
+    .whatsapp-float {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25D366;
+      border-radius: 50%;
+      padding: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+      z-index: 50;
+    }
+    .whatsapp-float img {
+      width: 50px;
+      height: 50px;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Versión escritorio -->
+<a href="https://wa.me/542236701866?text=Quiero%20reclamar%20mi%20bono%20100%25" class="hero desktop">
+  <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAUA..." alt="Promoción escritorio">
+</a>
+
+<!-- Versión móvil -->
+<a href="https://wa.me/542236701866?text=Quiero%20reclamar%20mi%20bono%20100%25" class="hero mobile">
+  <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAUA..." alt="Promoción móvil">
+</a>
+
+<!-- Botón flotante WhatsApp -->
+<a href="https://wa.me/542236701866?text=Quiero%20reclamar%20mi%20bono%20100%25" target="_blank" class="whatsapp-float">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+</a>
+
+</body>
+</html>
